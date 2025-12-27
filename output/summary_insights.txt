@@ -1,0 +1,27 @@
+Retail Sales Analysis - Key Insights
+----------------------------------
+Total Sales: 129588171
+Total Profit: 38797015.26
+Profit Margin (%): 29.94
+
+Sales & Profit by Region:
+               sales_amount       profit
+region                                  
+North America      32794429 9,853,112.38
+Asia               32540201 9,764,333.06
+Europe             32464631 9,721,180.19
+Middle East        31788910 9,458,389.63
+
+Top 10 Products by Sales:
+product_name
+Shirt     17968752
+Table     16831414
+Rice      16758316
+Laptop    16180288
+Oil       16099768
+Jeans     15588356
+Chair     15259882
+Mobile    14901395
+
+Loss Making Products:
+Series([], )
